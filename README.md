@@ -16,7 +16,7 @@ Download all five files from the latest release:
 
 
 
-https://github.com/vasilfx2/stratlab/releases/tag/v1.9.1
+https://github.com/vasilfx2/stratlab/releases/tag/v1.0.0
 
 
 
